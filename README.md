@@ -56,10 +56,7 @@ Sungkyunkwan University (SKKU)
 
 *Multi-Agent AI Orchestration Camp — 5th Cohort*
 
-<img alt="AI Agent" src="https://img.shields.io/badge/AI%20Agent-28634E?style=flat-square"/>
-<img alt="Multi-Agent" src="https://img.shields.io/badge/Multi--Agent-28634E?style=flat-square"/>
-<img alt="LLM" src="https://img.shields.io/badge/LLM-28634E?style=flat-square"/>
-<img alt="Orchestration" src="https://img.shields.io/badge/Orchestration-28634E?style=flat-square"/>
+<img alt="AI Agent" src="https://img.shields.io/badge/AI%20Agent-28634E?style=flat-square"/> <img alt="Multi-Agent" src="https://img.shields.io/badge/Multi--Agent-28634E?style=flat-square"/> <img alt="LLM" src="https://img.shields.io/badge/LLM-28634E?style=flat-square"/> <img alt="Orchestration" src="https://img.shields.io/badge/Orchestration-28634E?style=flat-square"/>
 
 ---
 
