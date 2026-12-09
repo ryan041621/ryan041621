@@ -60,6 +60,12 @@ Sungkyunkwan University (SKKU)
 
 ---
 
+## Contact & Connect
+
+[![Email](https://img.shields.io/badge/Email-28634E?style=flat-square&logo=maildotru&logoColor=white)](mailto:le850828@naver.com) [![GitHub](https://img.shields.io/badge/GitHub-28634E?style=flat-square&logo=github&logoColor=white)](https://github.com/ryan041621) [![Velog](https://img.shields.io/badge/Velog-28634E?style=flat-square&logo=velog&logoColor=white)](https://velog.io/@ryana/posts)
+
+---
+
 <div align="center">
 
 <em>Securing the Present. Building the Future with AI.</em>
