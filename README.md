@@ -18,9 +18,6 @@ With a Master's degree in Information Security, my expertise spans SIEM/SOAR ope
 
 Currently, I'm exploring the intersection of Cybersecurity and AI, with a focus on intelligent security automation and multi-agent AI orchestration.
 
-🎓 **M.S. in Information Security**  
-Sungkyunkwan University (SKKU)
-
 ---
 
 ## Areas of Expertise
