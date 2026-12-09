@@ -1,6 +1,4 @@
 <div align="center">
-<img src="./header.png" width="100%" alt="Hello, I'm Ryan"/>
-
 <br><br>
 
 <strong>✦ &nbsp; A B O U T &nbsp; M E &nbsp; ✦</strong>
@@ -43,7 +41,4 @@
 <img alt="Orchestration" src="https://img.shields.io/badge/Orchestration-28634E?style=flat-square"/>
 
 <br><br>
-
-<img src="./footer.png" width="100%" alt="Japanese forest stream"/>
-
 </div>
