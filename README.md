@@ -1,5 +1,6 @@
 <div align="center">
-
+<img src="./header.png" width="100%"/>
+<img src="./footer.png" width="100%"/>
 # Hello, I'm Ryan 🌿
 
 ### AI · Cloud · Security · Automation
