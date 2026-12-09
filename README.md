@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="./header.png" width="100%"/>
-
 <br><br>
 
 # 🚀 ABOUT ME
@@ -44,7 +41,4 @@
 ![Orchestration](https://img.shields.io/badge/Orchestration-EA580C?style=for-the-badge)
 
 <br><br>
-
-<img src="./footer.png" width="100%"/>
-
 </div>
