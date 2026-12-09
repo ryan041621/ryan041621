@@ -1,44 +1,72 @@
 <div align="center">
-<br><br>
 
-<strong>✦ &nbsp; A B O U T &nbsp; M E &nbsp; ✦</strong>
+<h1>Hi, I'm Ryan. 👋</h1>
 
-<h3>AI Trainee</h3>
+<strong>Cybersecurity Professional &amp; AI Trainee</strong>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,50:87B99B,100:FFFFFF&height=1" width="65%" alt=""/>
+<p><em>From Security Operations to Intelligent Security Automation.</em></p>
 
-<br><br>
+</div>
 
-<strong>✦ &nbsp; T E C H &nbsp; S T A C K &nbsp; ✦</strong>
+---
 
-<br><br>
+## About Me
 
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img alt="Git" src="https://img.shields.io/badge/Git-C76B52?style=flat-square&logo=git&logoColor=white"/>
-<img alt="GitHub" src="https://img.shields.io/badge/GitHub-64748B?style=flat-square&logo=github&logoColor=white"/>
-<img alt="Linux" src="https://img.shields.io/badge/Linux-A38B32?style=flat-square&logo=linux&logoColor=white"/>
-<img alt="Naver Cloud" src="https://img.shields.io/badge/Naver%20Cloud-27865D?style=flat-square"/>
-<img alt="AI" src="https://img.shields.io/badge/AI-8171A8?style=flat-square"/>
-<img alt="Cyber Security" src="https://img.shields.io/badge/Cyber%20Security-537E75?style=flat-square"/>
+I'm Ryan, a cybersecurity professional with nearly a decade of experience in Security Operations, Incident Response, and SOC Management across government, public, and financial institutions.
 
-<br><br>
+With a Master's degree in Information Security, my expertise spans SIEM/SOAR operations, detection engineering, cloud security monitoring, and security project management.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFFFFF,50:87B99B,100:FFFFFF&height=1" width="65%" alt=""/>
+Currently, I'm exploring the intersection of Cybersecurity and AI, with a focus on intelligent security automation and multi-agent AI orchestration.
 
-<br><br>
+🎓 **M.S. in Information Security**  
+Sungkyunkwan University (SKKU)
 
-<strong>✦ &nbsp; C U R R E N T L Y &nbsp; L E A R N I N G &nbsp; ✦</strong>
+---
 
-<h3>멀티 에이전트 AI 오케스트레이션 캠프</h3>
+## Areas of Expertise
 
-<sub>엔코아 · 5기 · ENCORE / 5th Cohort</sub>
+- Security Operations & SOC Management
+- Cyber Incident Response & Investigation
+- Detection Engineering & Threat Analysis
+- SIEM/SOAR Operations & Playbook Management
+- Cloud Security Monitoring
+- Malware & Phishing Analysis
+- Security Project Management (PM/PL)
+- Security Governance & Compliance Support
 
-<p><em>Multi-Agent AI Orchestration Camp</em></p>
+---
+
+## Areas of Interest
+
+- AI-Driven Security Operations
+- AI-Powered Security Automation
+- Agentic AI & Multi-Agent Systems
+- LLM Application Security
+- AI-Enhanced Threat Detection
+- Autonomous SOC
+- Human-in-the-Loop Security Workflows
+
+---
+
+## Currently Learning
+
+<sub>ENCORE · 5TH COHORT</sub>
+
+**[엔코아] 멀티 에이전트 AI 오케스트레이션 캠프 5기**
+
+*Multi-Agent AI Orchestration Camp — 5th Cohort*
 
 <img alt="AI Agent" src="https://img.shields.io/badge/AI%20Agent-28634E?style=flat-square"/>
-<img alt="Multi Agent" src="https://img.shields.io/badge/Multi%20Agent-28634E?style=flat-square"/>
+<img alt="Multi-Agent" src="https://img.shields.io/badge/Multi--Agent-28634E?style=flat-square"/>
 <img alt="LLM" src="https://img.shields.io/badge/LLM-28634E?style=flat-square"/>
 <img alt="Orchestration" src="https://img.shields.io/badge/Orchestration-28634E?style=flat-square"/>
 
-<br><br>
+---
+
+<div align="center">
+
+<em>Securing the Present. Building the Future with AI.</em>
+
+✦
+
 </div>
