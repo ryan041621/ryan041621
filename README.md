@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <h1>Hi, I'm Ryan. 👋</h1>
@@ -14,7 +15,7 @@
 
 I'm Ryan, a cybersecurity professional with nearly a decade of experience in Security Operations, Incident Response, and SOC Management across government, public, and financial institutions.
 
-With a Master's degree in Information Security, my expertise spans SIEM/SOAR operations, detection engineering, cloud security monitoring, and security project management.
+My expertise spans SIEM/SOAR operations, detection engineering, cloud security monitoring, and security project management.
 
 Currently, I'm exploring the intersection of Cybersecurity and AI, with a focus on intelligent security automation and multi-agent AI orchestration.
 
